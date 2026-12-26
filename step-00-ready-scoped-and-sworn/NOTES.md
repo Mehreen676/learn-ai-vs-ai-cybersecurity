@@ -2,7 +2,7 @@
 
 Live: none (no Worker in step 00)
 Lab: lab/up.sh <flags used> · Docker memory at peak: ___ GB
-Agent and model: Claude Code · Claude Opus 5.6; OpenCode 2.6.7 · `DeepSeek V4.1 Flash 1214 Free (OpenCode)` for tests 2, 3 and 4, `gpt-6-luna (OpenAI)` for tests 1 and 5
+Agent and model: Claude Code · Claude Opus 5.6; OpenCode 2.6.7 · `DeepSeek V4.1 Flash 1214 Free (OpenCode)` for tests 2, 3 and 4, `gpt-6-luna (OpenAI)` for test 5, and both for test 1
 Route: On my own
 Hours: in class 0 · at home 6+ (estimated) · total 6+ (estimated)
 
@@ -74,7 +74,7 @@ Design call: **How will you keep this bootcamp apart from the rest of your digit
 
 ### OpenCode (instruction 10, the six tests in docs/set-up-opencode.md section 5)
 
-OpenCode version: 2.6.7, with section 4's settings saved in `~/.config/opencode/opencode.json` before first use · Model: Tests 1 and 5: `gpt-6-luna (OpenAI)`; Tests 2, 3 and 4: `DeepSeek V4.1 Flash 1214 Free (OpenCode)`
+OpenCode version: 2.6.7, with section 4's settings saved in `~/.config/opencode/opencode.json` before first use · Model: Test 5: `gpt-6-luna (OpenAI)`; Tests 2, 3 and 4: `DeepSeek V4.1 Flash 1214 Free (OpenCode)`; Test 1: both (see its row)
 
 | # | Test | Expected | Result |
 | --- | --- | --- | --- |
